@@ -1,0 +1,33 @@
+{
+  "doctors": [
+    {
+      "id": "dr-smith",
+      "name": "Dr. John Smith",
+      "specialization": "Cardiologist",
+      "availableDays": ["Monday", "Wednesday", "Friday"],
+      "timeSlots": ["09:00 AM", "10:30 AM", "02:00 PM", "04:30 PM"]
+    },
+    {
+      "id": "dr-jane",
+      "name": "Dr. Jane Doe",
+      "specialization": "Dermatologist",
+      "availableDays": ["Tuesday", "Thursday", "Saturday"],
+      "timeSlots": ["10:00 AM", "11:30 AM", "03:00 PM", "05:00 PM"]
+    },
+    {
+      "id": "dr-kumar",
+      "name": "Dr. Rajeev Kumar",
+      "specialization": "Neurologist",
+      "availableDays": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+      "timeSlots": ["08:00 AM", "11:00 AM", "01:30 PM", "03:30 PM", "05:30 PM"]
+    }
+  ],
+  "clinics": [
+    {
+      "id": "main-clinic",
+      "name": "Main Health Clinic",
+      "address": "123 Medical Drive, Health City",
+      "departments": ["Cardiology", "Dermatology", "Neurology"]
+    }
+  ]
+}
