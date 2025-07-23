@@ -1,14 +1,15 @@
+'use client';
+
 import Image from "next/image";
 import Link from "next/link";
 
 export default function Home() {
   return (
-    <main className="min-h-screen bg-gradient-to-br from-blue-50 to-indigo-100">
+    <main className="min-h-screen bg-white">
       {/* Navigation */}
-      <nav className="bg-white shadow-sm">
+      <nav className="bg-blue-200 shadow-sm">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex justify-between h-16 items-center">
-           
             <div className="hidden md:flex space-x-8">
               <Link href="/" className="text-gray-700 hover:text-indigo-600 font-medium">
                 Home
@@ -19,7 +20,6 @@ export default function Home() {
               <Link href="/appointment" className="text-gray-700 hover:text-indigo-600 font-medium">
                 Doctor Appointments
               </Link>
-              
             </div>
             <div>
               <Link
@@ -63,11 +63,12 @@ export default function Home() {
               </Link>
             </div>
           </div>
-          <div className="relative h-80 md:h-96 lg:h-[500px]">
+          <div className="relative h-80 md:h-96 lg:h-[500px] flex justify-center items-center">
             <Image
-              src="/doctor-consultation.jpg" // Replace with your image
-              alt="Doctor consultation"
-              fill
+              src="/doctor.jpg"
+              alt="Doctor providing online consultation"
+              width={300}
+              height={400}
               className="object-contain"
               priority
             />
